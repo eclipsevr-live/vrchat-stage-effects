@@ -20,4 +20,4 @@ Four-second Unity render of neutral shapes. This shows the shader, not game-clie
 
 ## Verification
 
-The original PC avatar bundle was inspected for accessory rotation links. The neutral sample shader was rendered in a separate Unity 2022.3.22f1 project: 2,304 visible pixels at cut 0, 1,136 at cut 0.5, none at cut 1, and 2,304 again after reset. This test covers the shader, not a complete VRChat FX controller or a second-client run.
+The original PC avatar bundle was inspected for accessory rotation links. The neutral sample shader was rendered in a separate Unity 2022.3.22f1 project: 2,304 visible pixels at cut 0, 1,136 at cut 0.5, none at cut 1, and 2,304 again after reset. A separate Unity editor test added a skinned marker to the VRChat SDK sample humanoid. The generated partner's marker had a local-space rotation link to the lead marker bone and no duplicate PhysBones. Both figures restored their distinct materials over two sampled animation cycles. Neither check is a live VRChat client test.
