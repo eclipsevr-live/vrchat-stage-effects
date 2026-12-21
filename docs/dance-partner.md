@@ -17,6 +17,11 @@ The partner's body followed, but the hair and tail did not. The optimization pas
 - If the lead already simulates the accessory, have the clone follow those driven bones. Avoid leaving a second PhysBone on the same clone chain to fight the follow link.
 - Inspect the packaged avatar again. In the production PC build, the check found rotation links on all 10 tail and 105 weighted hair bones, with no duplicate clone PhysBones. Those are results from that rig, not target counts.
 
+## Catch broken links before exporting
+
+In an Avatars SDK project, copy [CloneFollowAudit.cs](../sample/Assets/Eclipse/Editor/CloneFollowAudit.cs) into an Editor folder. On a generated same-rig partner, select the visual root (for example, clone-1) and run **Tools > Eclipse > Audit Selected Dance Partner**. The read-only audit checks weighted bones against matching lead paths and reports missing rotation sources. A different rig or intentionally static accessory can legitimately produce a warning. The audit does not change the scene, estimate live motion or replace a game-client check.
+
+
 ## A small reproduction
 
 Use a basic licensed humanoid, with one visible weighted accessory chain under the head or hips. Start with one partner and no dissolve. Move that chain on the lead and confirm the partner follows. In a disposable variant, remove a needed accessory link: the body should still track while the accessory stops following correctly. Restore the link, rebuild, then repeat the movement. Compare the same four checks in each variant: body, fingers, accessory, visibility toggle.
