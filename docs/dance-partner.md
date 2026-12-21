@@ -1,6 +1,8 @@
-# Make a VRChat avatar dance partner follow its hair and tail
+# Stage Double: make a VRChat dance partner follow its hair and tail
 
 Use a second visual of your own avatar. Keep it under the original avatar descriptor and drive it from the original rig. This is an authored stage effect, not a way to copy someone else's avatar.
+
+In the Eclipse demo, use the top-level **Demo Clone** toggle. For your own avatar, the setup below uses the upstream nxclone editor tool.
 
 ## Set up the partner
 
