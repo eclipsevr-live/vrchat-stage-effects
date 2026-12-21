@@ -12,6 +12,12 @@ The event build used Unity 2022.3.22f1, VRChat Avatars SDK 3.10.4, and nxclone 0
 **Credit:** [nxclone by nerdrx](https://github.com/nerdrx/nxclone) is the upstream MIT-licensed clone builder. Eclipse's contribution here is the stage workflow, the accessory-follow fix after trimming the partner, and the dissolve/reset recipe. This project does not redistribute the event avatar or any upstream package.
 
 
+## Preview
+
+![Two Unity demo shapes dissolve and return to their original colors](media/dissolve-preview.gif)
+
+Four-second Unity render of neutral shapes. This shows the shader, not game-client footage.
+
 ## Verification
 
 The original PC avatar bundle was inspected for accessory rotation links. The neutral sample shader was rendered in a separate Unity 2022.3.22f1 project: 2,304 visible pixels at cut 0, 1,136 at cut 0.5, none at cut 1, and 2,304 again after reset. This test covers the shader, not a complete VRChat FX controller or a second-client run.
